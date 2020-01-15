@@ -1,5 +1,36 @@
 # Functions
 
+**Table of Contents**
+**Util**
+* [alert](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#alert-string-real-)
+* [bool_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#bool_to_string-value-)
+* [chance](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#chance-percentage-)
+* [draw_nineslice_streched](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_streched-sprite-x1-y1-x2-y2-color-)
+* [draw_set_font_ext](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_set_font_ext-font-colour-halign-valign-alpha-)
+* [draw_text_outline](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_text_outline-x-y-text-separation-width-outline_color-scale-angle-alpha-)
+* [numbers_only](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#numbers_only-number-default-)
+* [particles_create_above](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#particles_create_above-particle_type-x-y-amount-)
+* [particles_create_below](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#particles_create_below-particle_type-x-y-amount-)
+* [screen_shake](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#screen_shake-amount-frequency-duration-)
+* [string_split](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#string_split-text-delimiter-)
+* [teleport_to](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#teleport_to-distance-direction-)
+* [to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#to_string-value-)
+* [wave](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#wave-from-to-duration-offset-)
+
+**UI**
+* [draw_nineslice_tiled](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_tiled-sprite-x1-y1-x2-y2-color-alpha-random-)
+* [gui_is_mouse_over](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_is_mouse_over)
+* [gui_setup_collision](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_setup_collision-from-)
+* [gui_create_label](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_create_label-text-x-y-fonttype-fontcolor-fontalign-fontscale-)
+* [gui_create_button](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_create_button-x-y-width-height-text-function-function-arg0-function-arg1-function-arg2-function-arg3-function-arg4-function-arg5-)
+* [gui_create_slider](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_create_slider-x-y-width-height-sliderwidth-sliderheight-valuemin-valuemax-valueupdate-)
+* [gui_modal](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_modal-text-options-event_perform-type-event_perform-number-)
+* [gui_mouse_x](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_mouse_x)
+* [gui_mouse_y](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_mouse_y)
+
+
+***
+
 ## Util
 
 ### alert( string, real* )
