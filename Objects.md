@@ -2,6 +2,32 @@
 
 **Table of Contents**
 
+**GUI**
+* [objGUI](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objgui)
+* [objGUILabel](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguilabel)
+* [objGUIPanel](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguipanel)
+* [objGUIButton](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguibutton)
+* [objGUICheckbox](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguicheckbox)
+* [objGUIRadiobutton](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguiradiobutton)
+* [objGUIInputText](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguiinputtext)
+* [objGUISlider](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguislider)
+* [objGUIDialogBox](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguidialogbox)
+* [objGUIContentPanelText](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguicontentpaneltext)
+* [objGUIContentPanelObject](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objguicontentpanelobject)
+
+**Objects**
+* [objInitializer](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objinitializer)
+* [objPause](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objpause)
+* [objModal](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objmodal)
+* [objModalButton](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objmodalbutton)
+* [objMusicBox](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objmusicbox)
+* [objParticleEngine](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objparticleengine)
+* [objShake](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objshake)
+* [objMouseGui](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objmousegui)
+
+**Options Menu**
+* [pnlOptions](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#pnloptions)
+
 ## GUI
 Most of objects here can and should be inherited to create more customized controls.
 
