@@ -73,9 +73,24 @@ particle_type: the particle created by the function part_type_create
 Description: Create n particles on layer particle_Above.
 
 ### particles_create_below( particle_type, x, y, amount )
-particle_type: the particle created by the function part_type_create
+*particle_type: the particle created by the function part_type_create
 * x: x position in the room
 * y: y position in the room
 * amount: amount of particles spawned at once
 
 Description: Create n particles on layer particle_Below.
+
+### screen_shake( amount, frequency, duration )
+* amount: displacement in pixels
+* frequency: in steps, how frequent the screen will shake
+* duration: in steps, for how many steps it will shake
+
+Description: shakes the screen/camera and returns it to the original position. Can be called multiple times and the values will be added, increasing the sensation of motion. 
+
+Don't forget in the rooms that you want to shake:
+1. On Views snipet
+2. Enable use of views
+3. Set visible when room starts
+
+![How to screen shake](https://drive.google.com/file/d/1DBuRCshnGBezOKY4VSrt0kkq8z40lhUk/view?usp=sharing)
+
