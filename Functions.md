@@ -92,5 +92,135 @@ Don't forget in the rooms that you want to shake:
 2. Enable use of views
 3. Set visible when room starts
 
-![How to screen shake](https://drive.google.com/file/d/1DBuRCshnGBezOKY4VSrt0kkq8z40lhUk/view?usp=sharing)
+### string_split( text, delimiter )
+* text: the text to be proccessed
+* delimiter: the 1 character to separete the array
+Description: breaks a string in a multipart array.
+
+Example: 
+
+`array = string_split("123;456;798", ";");`
+`Results in an array like below:`
+`array[0] = "123";`
+`array[1] = "456";`
+`array[2] = "789";`
+
+### teleport_to( distance, direction )
+* distance
+* direction
+Description: teleports an object to a given distance and direction
+
+### to_string( value )
+* value: any value that you want to convert to string
+Description: string() gives you 2 decimal places, this function will return all places if they exists. If the variable is a string, the function will detect it and return the string.
+
+### wave( from, to, duration, offset )
+* from: real number to start
+* to: real number to finish
+* duration: seconds from->to
+* offset: where the duration starts
+Credit: Shaun Spalding
+
+Description: returns a value that will wave back and forth between [from-to] over [duration] seconds.
+
+
+***
+
+
+## UI
+
+### draw_nineslice_tiled( sprite, x1, y1, x2, y2, color, alpha, random* )
+* sprite: a sprite to be nine-sliced
+* x1: the x coordinate of the top left corner
+* y1: the y coordinate of the top left corner
+* x2: the x coordinate of the bottom right corner
+* y2: the y coordinate of the bottom right corner
+* color: a color to be blended in the sprite
+* alpha: a transparency to be blended in the sprite
+* random(optional): the random seed to be used
+
+Description: this function is used heavly in all GUI items in this framework. It draws a rectangle image using a sprite that is spliced in 9 parts. All parts dimensions are preserved and tiled to fill the rectangle. Use a sprite that is divisible by 3 on it’s width and height. Also, you can use a sprite that have more than one image to produce and unique results.
+
+### gui_is_mouse_over()
+
+* Description: returns if the mouse is over a gui element.
+
+### gui_setup_collision( from )
+
+* from: GUI_TOPLEFT, GUI_CENTER
+
+Description: it’s an internal function that is called on gui elements on to setup the collision mask for the UI.
+
+### gui_create_label( text, x, y, fontType*, fontColor*, fontAlign*, fontScale* )
+
+* text: the text to be drawn
+* x: the x coordinate of the top left corner
+* y: the y coordinate of the top left corner
+* fontType(optional): the font resource to be used in the text
+* fontColor(optional): the colour code to be used in the text Ex.: c_white
+* fontAlign(optional): the font alignment to be used in the text
+* fontScale(optional): the scale of the font to be used in the text
+
+Description: you can easily create a label on the screen using this function. It returns the object created if you need to do further customizations. Refer to the label object for more information.
+
+### gui_create_button( x, y, width, height, text, function*, function arg0*, function arg1*, function arg2*, function arg3*, function arg4*, function arg5* )
+* x: the x coordinate of the top left corner
+* y: the y coordinate of the top left corner
+* width: the width of the button in pixels
+* height: the height of the button in pixels
+* text: the text to be displayed in the button
+* function(optional): the function that the button will call, this need to be a script created by the user
+* function arg0(optional): the 1º parameter passed to the function
+* function arg1(optional): the 2º parameter passed to the function
+* function arg2(optional): the 3º parameter passed to the function
+* function arg3(optional): the 4º parameter passed to the function
+* function arg4(optional): the 5º parameter passed to the function
+* function arg5(optional): the 6º parameter passed to the function
+
+Description: you can easily create a gui button using this function. It returns the object created if you need to do further customizations. Refer to the button object for more information.
+
+Example: 
+
+`gui_create_button(10, 10, 200, 40, "Standard", alert, "Standard clicked");`
+
+It creates a button at x=10, y=10, width=200, height=40. With a text "Standard" and, when clicked, will call the alert function and pass the parameter "Standard clicked" to it.
+
+### gui_create_slider( x, y, width, height, sliderWidth*, sliderHeight*, valueMin*, valueMax*, valueUpdate* )
+* x: the x coordinate of the top left corner
+* y: the y coordinate of the top left corner
+* width: the width of the button in pixels
+* height: the height of the button in pixels
+* sliderWidth(optional): the width of the slider in pixels
+* sliderHeight(optional): the height of the slider in pixels
+* valueMin(optional): the minimum value of the slider
+* valueMax(optional): the maximum value of the slider
+* valueUpdate(optional): the value set on the creation between min and max
+
+Description: this function allows you to easily creates a gui slider. Use the valueFinal of the object to get a value between Min and Max based on the position of the slider. Refer to the slider object for more information.
+
+### gui_modal( text, options, event_perform type, event_perform number )
+* text: the text, usually a question, to be displayed
+* options: the options that will appear as text buttons separated by pipe "|". Ex.: "Ok|Undo|Cancel"
+* event_perform type: an object event to call when a modal button is clicked
+* event_perform number: an object event number to call when a modal button is clicked
+
+Description: this pauses the game, creates a panel with a question and some buttons. Everything is pause until a question is answered (a button click). When a button is clicked the game is unpaused, a variable modalAnswer is set with the string of the clicked button on the object that called the function and the event of that object is called.
+
+Example: 
+
+objQuestion calls the function
+
+`gui_modal("A modal with two options.", "Ok|Cancel", ev_other, ev_user1);`
+
+When Ok is clicked the game is unpaused
+
+A modalAnswer is set to “Ok” on the objTest
+
+The User Event 1 is called on the objTest
+
+### gui_mouse_x()
+### gui_mouse_y()
+Description: those are internal functions to get the mouse pointer. Deep down, they use the functions device_mouse_x_to_gui(0) and device_mouse_y_to_gui(0). This is done to slightly enhance the performance, as those GM functions are called just one time per step and then stored.
+
+
 
