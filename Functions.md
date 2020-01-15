@@ -5,14 +5,17 @@
 ### alert( string, real* )
 * string: a string that you want to print in debug
 * real(optional): a real that you want to print in debug
+
 Description: a shorthand version of show_debug_message("Value: " + string(value)).
 
 ### bool_to_string( value )
 * value: a true or false value
+
 Description: return the string “true” or “false” given a boolean argument.
 
 ### chance( percentage )
 * percentage: a number between 0 and 1
+
 Description: returns true if random roll is below the percentage.
 
 ### draw_nineslice_streched( sprite, x1, y1, x2, y2, color )
@@ -22,7 +25,9 @@ Description: returns true if random roll is below the percentage.
 * x2: the x coordinate of the bottom right corner
 * y2: the y coordinate of the bottom right corner
 * color: a color to be blended in the sprite
+
 Credit: HeartBeast
+
 Description: draws a rectangle image using a sprite that is spliced in 9 parts. Corner parts are preserved, but the middle bit are streched to fill the rectangle. Use a sprite that is divisible by 3 on it’s width and height.
 
 ### draw_set_font_ext( font, colour*, halign*, valign*, alpha* )
@@ -31,7 +36,9 @@ Description: draws a rectangle image using a sprite that is spliced in 9 parts. 
 * halign(optional): horizontal alignment (fa_left, fa_center, fa_right)
 * valign(optional): vertical alignment (fa_top, fa_middle, fa_bottom)
 * alpha(optional): the alpha to set (between 0 and 1)
+
 Description: it’s a shorthand version of a paragraph of code below.
+
 `draw_set_font(wFont);
 draw_set_colour(wColour);
 draw_set_halign(wHalign);
@@ -48,11 +55,13 @@ draw_set_alpha(wAlpha);`
 * scale(optional): the scale of the text that will be drawn
 * angle(optional): the angle of the text that will be drawn
 * alpha(optional): the alpha of the text that will be drawn
+
 Description: draw a text on the screen according to the parameters given. The text will have a outline on it. The default outline color is black.
 
 ### numbers_only( number, default )
 * number: a string containing numbers or not
 * default: if no number is found returns this
+
 Description: check a string for numbers and return it. If doesn’t find any number, return the default value.
 
 ### particles_create_above( particle_type, x, y, amount )
@@ -60,6 +69,7 @@ particle_type: the particle created by the function part_type_create
 * x: x position in the room
 * y: y position in the room
 * amount: amount of particles spawned at once
+
 Description: Create n particles on layer particle_Above.
 
 ### particles_create_below( particle_type, x, y, amount )
@@ -67,4 +77,5 @@ particle_type: the particle created by the function part_type_create
 * x: x position in the room
 * y: y position in the room
 * amount: amount of particles spawned at once
+
 Description: Create n particles on layer particle_Below.
