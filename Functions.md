@@ -1,6 +1,7 @@
 # Functions
 
 **Table of Contents**
+
 **Util**
 * [alert](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#alert-string-real-)
 * [bool_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#bool_to_string-value-)
