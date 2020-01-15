@@ -11,10 +11,10 @@ If you like this, please consider donating any amount through this [PayPal link]
 The name is because when I was starting to develop my games  I usually put gregorian chant music to play. Nowadays a put from metal to blues, sometimes chant music. =]
 
 ## Thanks to
-Gurpreet S. Matharoo
-Samuel Venable
-Frosty Cat
-Game Maker Community
-Heartbeast
-Shaun Spalding
+* Gurpreet S. Matharoo
+* Samuel Venable
+* Frosty Cat
+* Game Maker Community
+* Heartbeast
+* Shaun Spalding
 
