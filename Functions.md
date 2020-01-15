@@ -73,7 +73,7 @@ particle_type: the particle created by the function part_type_create
 Description: Create n particles on layer particle_Above.
 
 ### particles_create_below( particle_type, x, y, amount )
-*particle_type: the particle created by the function part_type_create
+* particle_type: the particle created by the function part_type_create
 * x: x position in the room
 * y: y position in the room
 * amount: amount of particles spawned at once
