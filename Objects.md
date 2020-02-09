@@ -159,14 +159,11 @@ It draws a box where you can put a big text and it’s scrollable. Text is clipp
 * scrollWidth: the width of the scroll that will be positioned on the left of the box.
 
 ### objGUIContentPanelObject
-It draws a box where you can put equaly sized buttons (and maybe other objects). The scroll bar and mouse wheel are fully functional.
+It draws a box where you can put GUI components that can be scrolled up and down. Place your components and layout them inside it. Add each component to the lstContent with ds_list_add(). The "buttons and labels" will be activated and deactivated if they are inside or outside the box. The scroll bar and mouse wheel are fully functional.
 * width: the width of the box
 * height: the height of the box
-* borderOffset: the border offset in pixels that the objects will be placed inside the box.
-* elementOffset: the distance between elements inside the box
+* heightIncrement: the "line height", an amount in pixels that get scrolled up and down.
 * scrollWidth: the width of the scroll that will be positioned on the left of the box.
-* elementWidth: the width of the elements placede inside the box. You need to provide this value.
-* elementHeight: the height of the elements placede inside the box. You need to provide this value.
 * lstContent: the list of objects that is inside the box. You need to provide this value.
 
 ## Objects
