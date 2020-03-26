@@ -232,9 +232,9 @@ Description: this function allows you to easily creates a gui slider. Use the va
 
 ### gui_modal( text, options, event_perform type, event_perform number )
 * text: the text, usually a question, to be displayed
-* options: the options that will appear as text buttons separated by pipe "|". Ex.: "Ok|Undo|Cancel"
-* event_perform type: an object event to call when a modal button is clicked
-* event_perform number: an object event number to call when a modal button is clicked
+* options(optional): the options that will appear as text buttons separated by pipe "|". Ex.: "Ok|Undo|Cancel", default is Ok
+* event_perform type(optional): an object event to call when a modal button is clicked
+* event_perform number(optional): an object event number to call when a modal button is clicked
 
 Description: this pauses the game, creates a panel with a question and some buttons. Everything is pause until a question is answered (a button click). When a button is clicked the game is unpaused, a variable modalAnswer is set with the string of the clicked button on the object that called the function and the event of that object is called.
 
