@@ -32,6 +32,7 @@
 **Rebindable Keys**
 * [RebindKeysConfigs](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebindkeysconfigs)
 * [rebind_keys_initialize](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebind_keys_initialize)
+* [key_code_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#key_code_to_string-code-)
 
 ***
 
@@ -270,9 +271,10 @@ Description: change the list with the player's actions and default commands.
 
 Example:
 
-ARRAY FOLLOWS THE ControlsEnum:
+Array follows the ControlsEnum:
 
 PlayerAction, Name, DefaultInputType, DefaultValue, AlternativeInputType, AlternativeValue
+
 
 `ds_list_add(controls, [PlayerActionEnum.Up,			"Up",				InputTypeEnum.Keyboard, ord("W"),	InputTypeEnum.Keyboard, vk_up ]);
 ds_list_add(controls, [PlayerActionEnum.Left,		"Left",				InputTypeEnum.Keyboard, ord("A"),	InputTypeEnum.Keyboard, vk_left ]);
@@ -289,3 +291,30 @@ ds_list_add(controls, [PlayerActionEnum.WeaponPrev, "Weapon Previous",	InputType
 ### key_code_to_string( code )
 * code : constants or keyboard strings
 Description: convert a constant or a keyboard key to a string. Ex.: vk_space becomes Space 
+
+### check_key( PlayerActionEnum.[] )
+* PlayerActionEnum.[]: as enumerator option
+Description: returns a true or false if the player action is being performed by a key command or not. Use it instead of the following keyboard_check or mouse_check_button or gamepad_button_check.
+
+Example: 
+
+` if( check_key( PlayerActionEnum.Shoot ) ){ //do something }`
+
+### check_key_pressed( PlayerActionEnum.[] )
+* PlayerActionEnum.[]: as enumerator option
+Description: returns a true or false if the player action was just performed by a key command pressed or not. Use it instead of the following keyboard_check_pressed or mouse_check_button_pressed or gamepad_button_check_pressed.
+
+Example: 
+
+` if( check_key_pressed( PlayerActionEnum.Shoot ) ){ //do something }`
+
+
+### check_key_released( PlayerActionEnum.[] )
+* PlayerActionEnum.[]: as enumerator option
+Description: returns a true or false if the player action was just performed by a key command released or not. Use it instead of the following keyboard_check_released or mouse_check_button_released or gamepad_button_check_released.
+
+Example: 
+
+` if( check_key_released( PlayerActionEnum.Shoot ) ){ //do something }`
+
+
