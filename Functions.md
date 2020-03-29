@@ -270,10 +270,11 @@ Description: change the list with the player's actions and default commands.
 
 Example:
 
-`--ARRAY FOLLOWS THE ControlsEnum
+ARRAY FOLLOWS THE ControlsEnum:
 
---PlayerAction, Name, DefaultInputType, DefaultValue, AlternativeInputType, AlternativeValue
-ds_list_add(controls, [PlayerActionEnum.Up,			"Up",				InputTypeEnum.Keyboard, ord("W"),	InputTypeEnum.Keyboard, vk_up ]);
+PlayerAction, Name, DefaultInputType, DefaultValue, AlternativeInputType, AlternativeValue
+
+`ds_list_add(controls, [PlayerActionEnum.Up,			"Up",				InputTypeEnum.Keyboard, ord("W"),	InputTypeEnum.Keyboard, vk_up ]);
 ds_list_add(controls, [PlayerActionEnum.Left,		"Left",				InputTypeEnum.Keyboard, ord("A"),	InputTypeEnum.Keyboard, vk_left ]);
 ds_list_add(controls, [PlayerActionEnum.Down,		"Down",				InputTypeEnum.Keyboard, ord("S"),	InputTypeEnum.Keyboard, vk_down ]);
 ds_list_add(controls, [PlayerActionEnum.Right,		"Right",			InputTypeEnum.Keyboard, ord("D"),	InputTypeEnum.Keyboard, vk_right ]);
