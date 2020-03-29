@@ -29,6 +29,9 @@
 * [gui_mouse_x](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_mouse_x)
 * [gui_mouse_y](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_mouse_y)
 
+**Rebindable Keys**
+* [RebindKeysConfigs](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebindkeysconfigs)
+* [rebind_keys_initialize](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebind_keys_initialize)
 
 ***
 
@@ -255,4 +258,33 @@ The User Event 1 is called on the objTest
 Description: those are internal functions to get the mouse pointer. Deep down, they use the functions device_mouse_x_to_gui(0) and device_mouse_y_to_gui(0). This is done to slightly enhance the performance, as those GM functions are called just one time per step and then stored.
 
 
+***
 
+## Rebindable Keys
+
+### RebindKeysConfigs()
+Description: this is where the enums are. You should define the `PlayerActionEnum` accordingly with the actions that your player will have in your game. Do not change the other enums here.
+
+### rebind_keys_initialize()
+Description: change the list with the player's actions and default commands.
+
+Example:
+
+`--ARRAY FOLLOWS THE ControlsEnum
+
+--PlayerAction, Name, DefaultInputType, DefaultValue, AlternativeInputType, AlternativeValue
+ds_list_add(controls, [PlayerActionEnum.Up,			"Up",				InputTypeEnum.Keyboard, ord("W"),	InputTypeEnum.Keyboard, vk_up ]);
+ds_list_add(controls, [PlayerActionEnum.Left,		"Left",				InputTypeEnum.Keyboard, ord("A"),	InputTypeEnum.Keyboard, vk_left ]);
+ds_list_add(controls, [PlayerActionEnum.Down,		"Down",				InputTypeEnum.Keyboard, ord("S"),	InputTypeEnum.Keyboard, vk_down ]);
+ds_list_add(controls, [PlayerActionEnum.Right,		"Right",			InputTypeEnum.Keyboard, ord("D"),	InputTypeEnum.Keyboard, vk_right ]);
+ds_list_add(controls, [PlayerActionEnum.Shoot,		"Shoot",			InputTypeEnum.Keyboard, vk_space,	InputTypeEnum.Mouse,	mb_left ]);
+ds_list_add(controls, [PlayerActionEnum.Run,		"Run",				InputTypeEnum.Keyboard, vk_shift,	InputTypeEnum.Mouse,	mb_right ]);
+ds_list_add(controls, [PlayerActionEnum.Weapon1,	"Weapon1",			InputTypeEnum.Nothing,  -1,			InputTypeEnum.Nothing,	-1 ]);
+ds_list_add(controls, [PlayerActionEnum.Weapon2,	"Weapon2",			InputTypeEnum.Nothing,  -1,			InputTypeEnum.Nothing,	-1 ]);
+ds_list_add(controls, [PlayerActionEnum.Weapon3,	"Weapon3",			InputTypeEnum.Nothing,  -1,			InputTypeEnum.Nothing,	-1 ]);
+ds_list_add(controls, [PlayerActionEnum.WeaponNext, "Weapon Next",		InputTypeEnum.Nothing,  -1,			InputTypeEnum.Mouse,	MB_WHEEL_UP ]);
+ds_list_add(controls, [PlayerActionEnum.WeaponPrev, "Weapon Previous",	InputTypeEnum.Nothing,  -1,			InputTypeEnum.Mouse,	MB_WHEEL_DOWN ]);`
+
+### key_code_to_string( code )
+* code : constants or keyboard strings
+Description: convert a constant or a keyboard key to a string. Ex.: vk_space becomes Space 
