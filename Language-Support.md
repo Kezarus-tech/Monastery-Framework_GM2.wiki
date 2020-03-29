@@ -18,7 +18,7 @@ The Language Support are prepared for Latin characters and also for Cyrillic, Ja
 ## The Architecture
 
 ### Global Variables
-These variables shoud NEVER be changes outside of the Framework. Don't do it.
+These variables shoud NEVER be changed outside of the Framework. Don't do it.
 
 * global.language: stores the language that is stored at the CONFIG.INI of your game and is loaded from there by the function lang_initialize()
 * global.language_map: this stores all key/value pairs and is set by the function lang_load() whenever you change the language on the Language Support Screen
