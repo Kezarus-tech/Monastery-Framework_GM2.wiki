@@ -2,3 +2,4 @@
 * [Functions](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#functions)
 * [Objects](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objects)
 * [Language Support](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Language-Support#language-support)
+* [Rebindable Keys](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Rebindable-Keys#rebindable-keys)
