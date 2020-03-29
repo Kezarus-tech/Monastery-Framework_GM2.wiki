@@ -7,6 +7,7 @@ An easy to use and fast way to make your game able to Rebind Keys. You can set i
 2. At RebindKeysConfigs->PlayerActionEnum, change this enum to accommodate all player's inputs
 3. At rebind_keys_initialize, change this list to have all inputs with Names and Values (follow  the example)
 
+## Functions to Use
 And you are set! Whenever you need to call the following functions just use the subistitute as follows:
 * keyboard_check / mouse_check_button / gamepad_button_check 
     * Use -> check_key( PlayerActionEnum.[] )
@@ -27,7 +28,7 @@ You can, and should, use the connected_gamepad to get the gamepad for your axis 
 * global.lstControls: stores the full list of commands and default key values for easy of use;
 * global.key_mapping: stores the map with all the current key values to be checked;
 * global.key_mapping_alt: stores the map with all the current alternate key values to be checked;
-* global.connected_gamepad: the gamepad connected; whenever you need to call the gamepad with functions like gamepad_axis_value use the global.connected_gamepad where it expects the device variable;
+* global.connected_gamepad: the gamepad connected; whenever you need to call the gamepad with functions like gamepad_axis_value() use the global.connected_gamepad where it expects the "device" variable;
 
 ### The Rebind Keys Screen
 You can (and should!!!) modify this screen for your game. You can safely remove the "Test Room" button but I advise you to surround with a "if( dev_version )" in case you need to check and debug if everything is alright.
