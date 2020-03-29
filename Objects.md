@@ -24,6 +24,7 @@
 * [objParticleEngine](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objparticleengine)
 * [objShake](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objshake)
 * [objMouseGui](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objmousegui)
+* [objgamepaddetector](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#objgamepaddetector)
 
 **Options Menu**
 * [pnlOptions](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Objects#pnloptions)
