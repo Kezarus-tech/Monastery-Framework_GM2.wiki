@@ -197,6 +197,9 @@ This object is created by the function gui_modal. You can change the general app
 ### objModalButton
 It’s created by the objModal and should not be created separately.
 
+### objMouseGui
+This object is created at the game start and is persistent. It’s sole purpose is to improve performance and hold the mouse_x_to_gui and mouse_y_to_gui variables instead of been called by the GUI objects in every Step event.
+
 ### objMusicBox
 This object is persistent and created at the start of the game on the objInitializer. It controls what musics are playing and in which rooms. It keep them playing and randomise the next.
 * playlistA: the array that contains the music resources that needs to be played on the standard rooms (Rooms A).
@@ -209,8 +212,10 @@ This object is persistent and created at the start of the game on the objInitial
 ### objShake
 This object is created by the function screen_shake() and should only be called there.
 
-### objMouseGui
-This object is created at the game start and is persistent. It’s sole purpose is to improve performance and hold the mouse_x_to_gui and mouse_y_to_gui variables instead of been called by the GUI objects in every Step event.
+### objGamepadDetector
+This object is persistent and created at the start of the game on the objInitializer. It detects if a controller is connected and sets the global.connected_gamepad. If no gamepad is connected it sets the variable to -1. Otherwise it sets the port that the gamepad is connected.
+
+As this object uses the Async event to detect the gamepad, it's pretty safe to plug and unplug a gamepad mid-game. All check_key() functions are prepared to handle this.
 
 ## OptionsMenu
 
