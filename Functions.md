@@ -30,9 +30,12 @@
 * [gui_mouse_y](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_mouse_y)
 
 **Rebindable Keys**
-* [RebindKeysConfigs](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebindkeysconfigs)
+* [RebindKeysConfigs](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#rebindkeysconfigs)
 * [rebind_keys_initialize](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#rebind_keys_initialize)
-* [key_code_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions/_edit#key_code_to_string-code-)
+* [key_code_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#key_code_to_string-code-)
+* [check_key](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#check_key-playeractionenum-)
+* [check_key_pressed](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#check_key_pressed-playeractionenum-)
+* [check_key_released](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#check_key_released-playeractionenum-)
 
 ***
 
