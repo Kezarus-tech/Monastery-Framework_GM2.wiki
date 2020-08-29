@@ -9,6 +9,7 @@
 * [draw_nineslice_streched](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_streched-sprite-x1-y1-x2-y2-color-)
 * [draw_set_font_ext](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_set_font_ext-font-colour-halign-valign-alpha-)
 * [draw_text_outline](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_text_outline-x-y-text-separation-width-outline_color-scale-angle-alpha-)
+* [map_get_default](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#map_get_default-map-key-mydefault-)
 * [numbers_only](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#numbers_only-number-default-)
 * [particles_create_above](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#particles_create_above-particle_type-x-y-amount-)
 * [particles_create_below](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#particles_create_below-particle_type-x-y-amount-)
