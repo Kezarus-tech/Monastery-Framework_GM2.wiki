@@ -97,6 +97,13 @@ draw_set_alpha(wAlpha);`
 
 Description: draw a text on the screen according to the parameters given. The text will have a outline on it. The default outline color is black.
 
+### map_get_default( map, key, myDefault )
+* map: a created GM map
+* key: a key for that map
+* myDefault: a value to use in case the key doen't exists
+
+Description: sometimes, specially when loading Jsons, you would want to retrieve default values when calling keys for a map. This allows you to avoid unecessary if/else blocks mid-code for each and every variable.
+
 ### numbers_only( number, default )
 * number: a string containing numbers or not
 * default: if no number is found returns this
