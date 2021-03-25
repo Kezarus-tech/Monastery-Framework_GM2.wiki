@@ -5,5 +5,6 @@
 * [Rebindable Keys](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Rebindable-Keys#rebindable-keys)
 * [Loaders](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Loaders)
 
+
 If you like this content, please consider a donation. =]
-[Donate](https://www.paypal.com/donate/?hosted_button_id=FLUN9247H623L&source=url)
+* [Donate](https://www.paypal.com/donate/?hosted_button_id=FLUN9247H623L&source=url)
