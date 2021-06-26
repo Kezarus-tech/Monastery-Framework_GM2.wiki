@@ -6,7 +6,7 @@
 * [alert](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#alert-string-real-)
 * [bool_to_string](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#bool_to_string-value-)
 * [chance](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#chance-percentage-)
-* [draw_nineslice_streched](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_streched-sprite-x1-y1-x2-y2-color-)
+* [draw_nineslice_streched](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_streched-sprite-x1-y1-x2-y2-color-) **DEPRECATED**
 * [draw_set_font_ext](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_set_font_ext-font-colour-halign-valign-alpha-)
 * [draw_text_outline](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_text_outline-x-y-text-separation-width-outline_color-scale-angle-alpha-)
 * [map_get_default](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#map_get_default-map-key-mydefault-)
@@ -20,7 +20,7 @@
 * [wave](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#wave-from-to-duration-offset-)
 
 **UI**
-* [draw_nineslice_tiled](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_tiled-sprite-x1-y1-x2-y2-color-alpha-random-)
+* [draw_nineslice_tiled](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#draw_nineslice_tiled-sprite-x1-y1-x2-y2-color-alpha-random-) **DEPRECATED**
 * [gui_is_mouse_over](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_is_mouse_over)
 * [gui_setup_collision](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_setup_collision-from-)
 * [gui_create_label](https://github.com/Kezarus-tech/Monastery-Framework_GM2/wiki/Functions#gui_create_label-text-x-y-fonttype-fontcolor-fontalign-fontscale-)
@@ -58,7 +58,7 @@ Description: return the string “true” or “false” given a boolean argumen
 
 Description: returns true if random roll is below the percentage.
 
-### draw_nineslice_streched( sprite, x1, y1, x2, y2, color )
+### draw_nineslice_streched( sprite, x1, y1, x2, y2, color ) **DEPRECATED**
 * sprite: a sprite to be nine-sliced
 * x1: the x coordinate of the top left corner
 * y1: the y coordinate of the top left corner
@@ -176,7 +176,7 @@ Description: returns a value that will wave back and forth between [from-to] ove
 
 ## UI
 
-### draw_nineslice_tiled( sprite, x1, y1, x2, y2, color, alpha, random* )
+### draw_nineslice_tiled( sprite, x1, y1, x2, y2, color, alpha, random* ) **DEPRECATED**
 * sprite: a sprite to be nine-sliced
 * x1: the x coordinate of the top left corner
 * y1: the y coordinate of the top left corner
